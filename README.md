@@ -10,9 +10,9 @@ _Note: for Phantasy Star Online: Blue Burst_
 
 
 ### REQUIRED Pre-Requisite
- *Ignore if you already have the psobb addons working*
+ *Ignore PSOBB Base Addon if you already have the psobb addons working*
  * #### [PSOBB Base Addon](https://github.com/Solybum/psobbaddonplugin?tab=readme-ov-file#installation)
-
+ * #### [solylib from Soly's PSOBB Addons](https://github.com/Solybum/PSOBBMod-Addons?tab=readme-ov-file#installation)
 
 ### Installation
 * Recommended Process: [Semi-Automatic Updating](./docs/Semi-Automatic_Updating.md)
